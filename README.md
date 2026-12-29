@@ -6,6 +6,26 @@ How much does predicting the next visual token tell us about the motion a decode
 
 [Research report (35 pages)](Research_Report.pdf) · [Six-model results](RealVideoPoet/SixModels/comparison.csv) · [Confusion matrices](RealVideoPoet/Confusion_Matrices) · [Video samples](demos)
 
+## Watch the demos
+
+### Kobe Walk
+
+![Kobe Walk preview](demos/Kobe_neural.gif)
+
+[Open or download MP4](https://raw.githubusercontent.com/SAKIBNAZMUS202453050007/MiniVideoPoet/main/demos/Kobe_neural.mp4)
+
+### Mountain lake
+
+![Mountain lake preview](demos/Lake49_native.gif)
+
+[Open or download MP4](https://raw.githubusercontent.com/SAKIBNAZMUS202453050007/MiniVideoPoet/main/demos/Lake49_native.mp4)
+
+### Studio trio
+
+![Studio trio preview](demos/Trio3_rhythm.gif)
+
+[Open or download MP4](https://raw.githubusercontent.com/SAKIBNAZMUS202453050007/MiniVideoPoet/main/demos/Trio3_rhythm.mp4)
+
 ## Findings
 
 The Llama-style decoder reached 35.63% next-token accuracy on 1,906 held-out UCF101 clips. Its generated frames changed by only 3.67 intensity levels on average, compared with 15.56 in reference footage. The report examines why accurate prediction under teacher forcing can coexist with weak motion during generation.
