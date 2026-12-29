@@ -8,6 +8,8 @@ How much does predicting the next visual token tell us about the motion a decode
 
 ## Watch the demos
 
+**[Browse all 83 videos by experiment](demos/README.md)** · [Download the repository for offline playback](https://github.com/SAKIBNAZMUS202453050007/MiniVideoPoet/archive/refs/heads/main.zip) and open `demos/index.html`.
+
 ### Kobe Walk
 
 ![Kobe Walk preview](demos/Kobe_neural.gif)
