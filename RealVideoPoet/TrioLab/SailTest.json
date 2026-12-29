@@ -1,0 +1,1 @@
+{"prefix_seconds": 2, "method": "Fixed procedural sailing scene. Audio RMS drives simulation time. Autocorrelation of the audio prefix selects a repeating continuation. Mast location recovered from final prefix frame. No future video input.", "mean_phase_difference": 0.018362458483740875}

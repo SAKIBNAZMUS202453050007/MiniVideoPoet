@@ -1,0 +1,15 @@
+{
+  "checkpoint": "9fabc177429adbf10386899f9bd2436f42ea0dcd70d2eb1f52a73811f7dac969",
+  "action": "Walking",
+  "fps": 6,
+  "model_tasks": [
+    "image",
+    "continue",
+    "inpaint"
+  ],
+  "style": "external watercolor filter",
+  "training_during_chain": false,
+  "prefix_frames": 12,
+  "frames": 60,
+  "variation": 6.962473034185205
+}

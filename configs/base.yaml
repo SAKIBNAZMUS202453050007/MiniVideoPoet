@@ -1,0 +1,55 @@
+# Mini-VideoPoet: reduced-scale reproduction of the VideoPoet pipeline
+# (tokenize -> predict next token -> reconstruct).
+seed: 1337
+output_dir: outputs
+
+data:
+  source: synthetic            # synthetic | folder
+  root: data
+  seq_len: 16                  # frames per clip (paper uses 17 @ 8 fps)
+  frame_size: 64
+  num_digits: 2                # objects per clip for the synthetic source
+  digit_size: 28
+  max_speed: 2.0
+  train_size: 20000
+  val_size: 512
+  video_dir: ""                # used when source == folder
+  batch_size: 32
+  num_workers: 2
+
+tokenizer:
+  codebook_size: 1024          # paper: 2^18 visual codes
+  emb_dim: 64
+  base_channels: 64
+  commitment: 0.25
+  ema_decay: 0.99
+  lr: 0.0003
+  weight_decay: 0.0
+  epochs: 8
+  steps_per_epoch: 500
+  log_every: 50
+  grad_clip: 1.0
+
+ar:
+  d_model: 384                 # paper: ~1.4B parameters
+  n_layers: 8
+  n_heads: 8
+  dropout: 0.1
+  lr: 0.0003
+  weight_decay: 0.01
+  epochs: 10
+  steps_per_epoch: 500
+  batch_size: 16
+  log_every: 50
+  grad_clip: 1.0
+  max_len: 1024
+  text_conditioning: true
+  text_dim: 384
+  text_model: sentence-transformers/all-MiniLM-L6-v2
+  task_probs:
+    uncond: 0.25
+    i2v: 0.25
+    future: 0.25
+    t2v: 0.25
+  temperature: 1.0
+  top_k: 64

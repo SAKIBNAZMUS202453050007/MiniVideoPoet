@@ -1,0 +1,22 @@
+{
+  "gpt": {
+    "validation": 4.827445607620672,
+    "matrix_L1": 0,
+    "train": 4.663159475018901
+  },
+  "llama": {
+    "validation": 3.4679788627504426,
+    "matrix_L1": 0,
+    "train": 3.3832083794378467
+  },
+  "multimodal": {
+    "validation": 3.639234712966967,
+    "matrix_L1": 0,
+    "train": 3.5511820567882273
+  },
+  "videopoet": {
+    "validation": 3.8964175997851154,
+    "matrix_L1": 0,
+    "train": 3.812557937352144
+  }
+}

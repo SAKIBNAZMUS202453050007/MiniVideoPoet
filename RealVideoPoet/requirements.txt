@@ -1,0 +1,7 @@
+torch>=2.5
+numpy
+opencv-python-headless
+pillow
+imageio-ffmpeg
+transformers>=4.46
+sentencepiece

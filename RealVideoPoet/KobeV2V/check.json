@@ -1,0 +1,15 @@
+{
+  "input": "KobeWalk.mp4",
+  "outputs": [
+    "BlueHour.mp4",
+    "WinterWalk.mp4"
+  ],
+  "fps": 12,
+  "frames": 61,
+  "method": "Color grading and procedural particle rendering. No learned video editing.",
+  "mean_absolute_pixel_change_vs_source_fixed_regions_left_right_overall": [
+    2.7226245937275952,
+    2.91300595900403,
+    13.118450360741122
+  ]
+}

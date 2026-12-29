@@ -1,0 +1,9 @@
+{
+  "prompt": "A cinematic photorealistic drone journey through a spectacular turquoise mountain lake. The camera slowly flies forward above the water. Tall green mountains surround the lake. Golden sunlight shines through the clouds. Gentle mist moves naturally across the mountains. Realistic water reflections and beautiful lighting. Smooth continuous camera movement. Professional cinematic film quality.",
+  "seed": 2031,
+  "steps": 25,
+  "frames": 49,
+  "fps": 8,
+  "model": "THUDM/CogVideoX-2b",
+  "source": "Transcribed from Kaggle draft and verified MP4"
+}

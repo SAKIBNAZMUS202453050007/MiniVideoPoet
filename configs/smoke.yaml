@@ -1,0 +1,49 @@
+seed: 1337
+output_dir: outputs/smoke
+data:
+  source: synthetic
+  root: data
+  seq_len: 8
+  frame_size: 48
+  num_digits: 2
+  digit_size: 16
+  max_speed: 3.0
+  train_size: 256
+  val_size: 32
+  batch_size: 4
+  num_workers: 0
+tokenizer:
+  codebook_size: 64
+  emb_dim: 32
+  base_channels: 32
+  commitment: 0.25
+  ema_decay: 0.99
+  lr: 0.0003
+  weight_decay: 0.0
+  epochs: 1
+  steps_per_epoch: 20
+  log_every: 5
+  grad_clip: 1.0
+ar:
+  d_model: 128
+  n_layers: 2
+  n_heads: 4
+  dropout: 0.0
+  lr: 0.0003
+  weight_decay: 0.01
+  epochs: 1
+  steps_per_epoch: 20
+  batch_size: 4
+  log_every: 5
+  grad_clip: 1.0
+  max_len: 512
+  text_conditioning: true
+  text_dim: 384
+  text_model: sentence-transformers/all-MiniLM-L6-v2
+  task_probs:
+    uncond: 0.25
+    i2v: 0.25
+    future: 0.25
+    t2v: 0.25
+  temperature: 1.0
+  top_k: 16

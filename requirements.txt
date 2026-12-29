@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+pyyaml
+pillow>=10.1
+matplotlib
+tqdm
+gradio>=4.0
+transformers>=4.40
+
+scikit-learn
+sentencepiece

@@ -1,0 +1,14 @@
+# Core (CPU wheels recommended for the 4GB local smoke test; install CUDA torch on cloud GPU)
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+pyyaml>=6.0
+tqdm>=4.66
+Pillow>=10.0
+matplotlib>=3.7
+soundfile>=0.12
+imageio>=2.34
+imageio-ffmpeg>=0.5
+gradio>=4.44
+transformers>=4.44
+ffmpeg-python>=0.2

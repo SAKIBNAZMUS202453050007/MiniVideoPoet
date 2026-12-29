@@ -1,0 +1,18 @@
+{
+  "Kobe": {
+    "start_seconds": 4.5,
+    "frames": 11,
+    "psnr_model": 23.369250897743864,
+    "psnr_static": 23.388951312637964,
+    "change_model": 0.16051890432098764,
+    "change_real": 10.189610982510288
+  },
+  "NightRoad": {
+    "start_seconds": 6,
+    "frames": 11,
+    "psnr_model": 22.838591866027937,
+    "psnr_static": 22.745874998689295,
+    "change_model": 0.27683899176954735,
+    "change_real": 7.37325295781893
+  }
+}

@@ -1,0 +1,57 @@
+seed: 1337
+output_dir: runs/shared
+data:
+  source: mixed
+  root: data
+  seq_len: 8
+  frame_size: 32
+  num_digits: 1
+  digit_size: 18
+  max_speed: 2.0
+  train_size: 960
+  val_size: 96
+  video_dir: ''
+  batch_size: 8
+  num_workers: 0
+  sources:
+  - synthetic
+  - digits
+  - letters
+  - shapes
+tokenizer:
+  codebook_size: 64
+  emb_dim: 32
+  base_channels: 16
+  commitment: 0.25
+  ema_decay: 0.95
+  lr: 0.001
+  weight_decay: 0.0
+  epochs: 16
+  steps_per_epoch: 120
+  log_every: 50
+  grad_clip: 1.0
+  mse_weight: 1.0
+ar:
+  d_model: 96
+  n_layers: 2
+  n_heads: 4
+  dropout: 0.1
+  lr: 0.001
+  weight_decay: 0.01
+  epochs: 10
+  steps_per_epoch: 400
+  batch_size: 16
+  log_every: 50
+  grad_clip: 1.0
+  max_len: 96
+  text_conditioning: true
+  text_dim: 512
+  text_model: t5-small
+  task_probs:
+    uncond: 0.15
+    i2v: 0.2
+    future: 0.2
+    t2v: 0.45
+  temperature: 1.0
+  top_k: 8
+  broadcast_text: true

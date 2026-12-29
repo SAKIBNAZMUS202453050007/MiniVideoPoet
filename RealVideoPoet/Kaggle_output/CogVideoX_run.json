@@ -1,0 +1,14 @@
+{
+  "prompt": "A cinematic aerial drone shot of a turquoise mountain lake at sunrise, gentle mist floating above the water, realistic reflections, natural golden lighting, detailed mountains, smooth camera movement.",
+  "seed": 2028,
+  "steps": 12,
+  "frames": 17,
+  "upscale": true,
+  "model": "THUDM/CogVideoX-2b",
+  "native_size": [
+    720,
+    480
+  ],
+  "gpu": "Tesla T4",
+  "fps": 8
+}

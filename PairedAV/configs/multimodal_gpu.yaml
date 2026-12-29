@@ -1,0 +1,52 @@
+seed: 42
+output_dir: outputs/multimodal_gpu
+
+data:
+  source: "synthetic"
+  root: data/moving_digits
+  train_size: 256
+  val_size: 64
+  seq_len: 12
+  frame_size: 48
+  batch_size: 1
+  num_workers: 0
+
+tokenizer:
+  codebook_size: 256
+  emb_dim: 64
+  base_channels: 32
+  commitment: 0.25
+  lr: 2.5e-4
+  grad_clip: 1.0
+  epochs: 2
+
+audio_tokenizer:
+  codebook_size: 256
+  emb_dim: 32
+  base_channels: 32
+  commitment: 0.25
+  lr: 2.5e-4
+  grad_clip: 1.0
+  epochs: 2
+
+ar:
+  d_model: 128
+  n_layers: 2
+  n_heads: 2
+  max_len: 192
+  seq_len_limit: 192
+  dropout: 0.12
+  lr: 3e-4
+  grad_clip: 1.0
+  batch_size: 1
+  epochs: 2
+  steps_per_epoch: 20
+  temperature: 1.0
+  top_k: 32
+  text_conditioning: false
+  text_model: ""
+  text_dim: 384
+
+superres:
+  enable: true
+  epochs: 2

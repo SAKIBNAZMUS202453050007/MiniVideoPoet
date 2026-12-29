@@ -1,0 +1,34 @@
+{
+  "HarborMotion.mp4": {
+    "frames": 14,
+    "width": 1024,
+    "height": 576,
+    "fps": 7.0,
+    "seconds": 2.0,
+    "mean_adjacent_difference": 2.4837192633213143
+  },
+  "HarborMotion_RealESRGAN_1080p.mp4": {
+    "frames": 14,
+    "width": 1920,
+    "height": 1080,
+    "fps": 7.0,
+    "seconds": 2.0,
+    "mean_adjacent_difference": 2.8624824039450774
+  },
+  "HarborNight.mp4": {
+    "frames": 17,
+    "width": 720,
+    "height": 480,
+    "fps": 8.0,
+    "seconds": 2.125,
+    "mean_adjacent_difference": 1.917891529224537
+  },
+  "HarborNight_RealESRGAN_1080p.mp4": {
+    "frames": 17,
+    "width": 1920,
+    "height": 1080,
+    "fps": 8.0,
+    "seconds": 2.125,
+    "mean_adjacent_difference": 1.8800306029771092
+  }
+}

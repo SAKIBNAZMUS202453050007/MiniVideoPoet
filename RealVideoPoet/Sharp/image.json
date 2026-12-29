@@ -1,0 +1,29 @@
+{
+  "task": "image",
+  "columns": [
+    "PSNR",
+    "SSIM",
+    "Laplacian variance"
+  ],
+  "original": [
+    18.98,
+    0.7912,
+    0.9118
+  ],
+  "prediction": [
+    26.1709,
+    0.8279,
+    208.6755
+  ],
+  "freeze": [
+    25.2782,
+    0.817,
+    236.54
+  ],
+  "compared_frames": 11,
+  "truth": [
+    361.2,
+    1.0,
+    229.0342
+  ]
+}

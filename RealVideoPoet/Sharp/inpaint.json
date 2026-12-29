@@ -1,0 +1,29 @@
+{
+  "task": "inpaint",
+  "columns": [
+    "PSNR",
+    "SSIM",
+    "Laplacian variance"
+  ],
+  "original": [
+    15.695,
+    0.7449,
+    1.3925
+  ],
+  "prediction": [
+    28.04,
+    0.8708,
+    187.1825
+  ],
+  "freeze": [
+    24.9525,
+    0.8149,
+    215.54
+  ],
+  "compared_frames": 4,
+  "truth": [
+    361.2,
+    1.0,
+    195.015
+  ]
+}

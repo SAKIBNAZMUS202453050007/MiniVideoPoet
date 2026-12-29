@@ -1,0 +1,58 @@
+{
+  "phrases": {
+    "Basketball": "An athlete dribbles a ball on the court",
+    "IceDancing": "Two skaters glide together on the ice",
+    "Kayaking": "A paddler moves a small boat through water",
+    "PlayingCello": "A seated musician draws a bow across cello strings"
+  },
+  "results": {
+    "gpt": {
+      "original": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.08838675171136856,
+        "win_fraction": 0.9130434989929199
+      },
+      "paraphrase": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.060353439301252365,
+        "win_fraction": 0.695652186870575
+      }
+    },
+    "llama": {
+      "original": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.44053488969802856,
+        "win_fraction": 0.9503105878829956
+      },
+      "paraphrase": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.08194704353809357,
+        "win_fraction": 0.5031055808067322
+      }
+    },
+    "multimodal": {
+      "original": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.39242467284202576,
+        "win_fraction": 0.9192546606063843
+      },
+      "paraphrase": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.1467422991991043,
+        "win_fraction": 0.8944099545478821
+      }
+    },
+    "videopoet": {
+      "original": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.23340310156345367,
+        "win_fraction": 0.9440993666648865
+      },
+      "paraphrase": {
+        "clips": 161,
+        "mean_wrong_minus_correct_nll": 0.17636007070541382,
+        "win_fraction": 0.8571428656578064
+      }
+    }
+  }
+}
